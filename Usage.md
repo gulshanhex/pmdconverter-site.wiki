@@ -13,3 +13,7 @@ Wrong-tool files can be handed to their matching converter without selecting the
 Studio includes 50 editable starter designs across ten categories. Replace sample names, dates and contact details. Use page/layer controls, undo/redo, imported fonts and project backups. The draft remains editable; PMD export flattens each page to one image. Back up before clearing browser data or moving to another domain/device.
 
 [Tutorials](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/) · [[Troubleshooting]]
+
+## Page setup and precise placement
+
+Choose **Custom page size** on Studio home or **Page setup** in a draft. Set width/height in mm, inches or points, switch orientation and choose whether to scale artwork. The change applies to every side/page and supports undo, autosave and backup recovery. Turn on **Snap** for a 1, 5 or 10 pt grid; Alt temporarily bypasses snapping. Guides and grid do not appear in exported PMDs.
