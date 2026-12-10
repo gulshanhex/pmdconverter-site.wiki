@@ -17,3 +17,7 @@ See [verification](https://github.com/gulshanhex/pmdconverter-site/blob/main/doc
 `src/config/site.ts` centralizes canonical URLs. Sitemap, metadata, social cards and `llms.txt`/`llms.md` share that origin. The supplied Ahrefs snapshots inform concise PDF/PMD, JPG/PNG, DOC/DOCX and Word/PageMaker wording; they do not guarantee rankings.
 
 `src/pwa/build.mjs` fingerprints fixed offline assets, never user documents. Hosted verification and installed runtime policy are distinct. Build `dist/`, bundle it into the engine, test the installed app, publish the engine, pin the site and verify automatic Cloudflare deployment. [Deployment](https://github.com/gulshanhex/pmdconverter-site/blob/main/docs/deployment.md) · [Engine architecture](https://github.com/gulshanhex/pmdconverter/wiki/Developer-guide)
+
+## Public crawler policy and AI documentation
+
+[robots.txt](https://pmdconverter-site.joanyadams3.workers.dev/robots.txt) explicitly allows documented Google/OpenAI/Claude/Mistral/Meta crawlers and allows other agents through the wildcard group. Private draft/verification query exclusions remain. Crawl permission does not prove indexing or citation. [llms.txt](https://pmdconverter-site.joanyadams3.workers.dev/llms.txt) links to the full [llms.md guide](https://pmdconverter-site.joanyadams3.workers.dev/llms.md): tool selection, workflows, Studio authoring, APIs, CLI/native Python, FAQs and template dimensions. These guides and refreshed real screenshots are also bundled with engine 1.3.1. Native Python remains independent version 1.3.0.
