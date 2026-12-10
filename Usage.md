@@ -17,3 +17,7 @@ Studio includes 50 editable starter designs across ten categories. Replace sampl
 ## Page setup and precise placement
 
 Choose **Custom page size** on Studio home or **Page setup** in a draft. Set width/height in mm, inches or points, switch orientation and choose whether to scale artwork. The change applies to every side/page and supports undo, autosave and backup recovery. Turn on **Snap** for a 1, 5 or 10 pt grid; Alt temporarily bypasses snapping. Guides and grid do not appear in exported PMDs.
+
+## Navigation and phone layout
+
+The current section has a colored navigation pill. The sun/moon icon switches theme and keeps the preference on this device. Breadcrumbs appear above the page content. On phones the right-side menu uses 75% of the screen width and scrolls when needed. Template cards have separate Design and Download buttons; precise specifications stay on the detail page. Conversion options are collapsed on narrow layouts so the file picker appears first.
