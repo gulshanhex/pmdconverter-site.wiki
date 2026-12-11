@@ -1,4 +1,12 @@
-# Setup
+# Open, install or build the website
+
+| Mode | Start here | Offline behavior |
+| --- | --- | --- |
+| Hosted in a browser | Open the public site | Fresh conversion/export requires an online check |
+| Hosted PWA | Use your browser's Install app or Add to Home Screen option, where available | Cached guides/templates can open; export still requires the online check |
+| Local bundled workspace | Install the engine and run `pmd-converter web` | Conversion and Studio run offline after setup |
+
+Before switching browser, device, domain or local port, download a Studio project backup.
 
 For the public site, open [PMD Converter](https://pmdconverter-site.joanyadams3.workers.dev/) in a modern browser. A PWA installation caches fixed app assets; hosted conversion/export still requires online verification.
 
@@ -16,4 +24,4 @@ npm run dev
 
 Use the Node version in `.nvmrc`. `prebuild` syncs assets from the exact pinned engine dependency. `site.config.json` controls the canonical origin; use `SITE_ORIGIN` when changing domains. Back up Studio drafts before moving browser origins.
 
-[[Usage]] · [[Developer-guide]]
+[Usage](Usage) · [Developer-guide](Developer-guide)

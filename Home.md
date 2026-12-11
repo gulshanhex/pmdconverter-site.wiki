@@ -1,10 +1,16 @@
-# PMD Converter website and Studio
+# PMD Converter website and Design Studio
 
-[Open workspace](https://pmdconverter-site.joanyadams3.workers.dev/) · [Source](https://github.com/gulshanhex/pmdconverter-site) · [Releases](https://github.com/gulshanhex/pmdconverter-site/releases)
+Use the [hosted workspace](https://pmdconverter-site.joanyadams3.workers.dev/) to turn documents or images into PMD, or design a publication from scratch. For scripted or fully offline conversion, see the [engine Wiki](https://github.com/gulshanhex/pmdconverter/wiki).
 
-- [[Setup]] — development, installation and offline modes
-- [[Usage]] — PDF, image, Word and 50 editable starter designs
-- [[Troubleshooting]] — fonts, storage, mobile controls and recovery
-- [[Developer-guide]] — architecture, SEO, PWA and deployment
+| I want to… | Start here |
+| --- | --- |
+| Convert PDF, JPG/PNG, or DOC/DOCX | [Conversion workflows](Usage) |
+| Create or recover an editable design | [Design Studio](Design-Studio) |
+| Install as an app or work offline | [Setup](Setup) |
+| Fix an export, layout, or storage problem | [Troubleshooting](Troubleshooting) |
+| Maintain the Astro site, PWA, or deployment | [Developer guide](Developer-guide) |
+| Open and check a PMD on Windows | [PageMaker verification](PageMaker-verification) |
 
-Files stay on the device. Each exported PMD page contains one image; editable elements remain in Studio drafts and backups. The hosted PWA requires online verification before conversion/export. Installed local tools work offline after setup.
+**Keep both files when editing matters:** a Studio project backup preserves layers; a PMD export contains flattened artwork. The hosted site processes your documents in the browser and requires online verification for conversion/export; the installed local workspace can run offline after setup.
+
+[Website source](https://github.com/gulshanhex/pmdconverter-site) · [Website releases](https://github.com/gulshanhex/pmdconverter-site/releases) · [Live build identity](https://pmdconverter-site.joanyadams3.workers.dev/version.json)

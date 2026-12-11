@@ -1,7 +1,11 @@
-[[Home]]
+**Website and Design Studio**
 
-[[Setup]] · [[Usage]]
+- [Home](Home)
+- [PDF, Image and Word workflows](Usage)
+- [Design Studio](Design-Studio)
+- [Install and use offline](Setup)
+- [Troubleshooting](Troubleshooting)
+- [Verify in PageMaker 7](PageMaker-verification)
+- [Developer guide](Developer-guide)
 
-[[Troubleshooting]]
-
-[[Developer-guide]]
+[Live app](https://pmdconverter-site.joanyadams3.workers.dev/) · [Engine Wiki](https://github.com/gulshanhex/pmdconverter/wiki)

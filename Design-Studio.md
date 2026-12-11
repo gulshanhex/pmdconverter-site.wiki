@@ -1,0 +1,17 @@
+# Design Studio: create, back up and export
+
+[Open Design Studio](https://pmdconverter-site.joanyadams3.workers.dev/pmd-design-studio/). Start from one of 50 editable starter designs, a blank page preset, or a custom size. The 22 downloadable blank PMDs are separate from the designed starters.
+
+1. **Set the page.** Choose a preset or enter dimensions in mm, inches, or points. To resize a draft, open **Page setup** and decide whether its artwork should scale. For a two-sided project, check each side.
+2. **Edit the canvas.** Replace placeholders. Add text, images, and shapes; use the layer panel to reorder, lock or hide. Import fonts locally if needed. Grid and guides do not print.
+3. **Use quick actions.** Right-click a canvas element, layer, or page tab. On a phone use **Quick actions**. Copy, cut, paste between pages in the same draft, duplicate, reorder, or undo. Shift+F10 opens the canvas menu where supported.
+4. **Back up before exporting.** Download an editable project backup with its assets and fonts. Autosave uses this browser and origin; it is not cloud sync. Import the backup on another device or domain.
+5. **Preview and export.** Inspect fonts, margins, placement and print size. Hidden layers won't print. Multi-page or two-sided exports can produce separate PMDs in a ZIP. Open the output in the intended PageMaker installation before submitting.
+
+| File | Use it for |
+| --- | --- |
+| Editable Studio backup | Reopening and editing the design |
+| PMD or PMD ZIP | Sending rendered pages to PageMaker |
+| Blank PMD template | Starting a separate blank publication |
+
+[Recover a draft](Troubleshooting) · [Verify in PageMaker](PageMaker-verification) · [Studio reference](https://github.com/gulshanhex/pmdconverter-site/blob/main/docs/studio.md)
