@@ -11,7 +11,7 @@
 | File | Use it for |
 | --- | --- |
 | Editable Studio backup | Reopening and editing the design |
-| PMD or PMD ZIP | Sending rendered pages to PageMaker |
+| PMD or PMD ZIP | One flattened image per page. If the PMD opens, move or resize that entire image and add new objects above it in PageMaker. Text, shapes and photos already inside it cannot be edited separately. |
 | Blank PMD template | Starting a separate blank publication |
 
 [Recover a draft](Troubleshooting) · [Verify in PageMaker](PageMaker-verification) · [Studio reference](https://github.com/gulshanhex/pmdconverter-site/blob/main/docs/studio.md)
