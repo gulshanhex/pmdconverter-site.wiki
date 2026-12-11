@@ -12,7 +12,7 @@ Start by opening the tool for your source format. Choose a small, non-confidenti
 
 Wrong-tool files can be handed to their matching converter without selecting them again. For mixed batches, handle each file type in its matching tool. If browser storage is blocked, follow the displayed recovery instructions.
 
-Studio includes 50 editable starter designs across ten categories. Replace sample names, dates and contact details. Use page/layer controls, undo/redo, imported fonts and project backups. The draft remains editable; PMD export flattens each page to one image. Back up before clearing browser data or moving to another domain/device.
+Studio includes 50 starter designs across ten categories. A PMD export flattens each page to one image. See [what you can edit after export](PageMaker-verification#what-you-can-edit-after-export).
 
 **First conversion:** open or drop a file, confirm size and placement, inspect the preview, and export. For PDF and Word, select the intended pages before downloading a PMD or ZIP. For photos, verify orientation and margins. If an exact Word layout matters, export a PDF from Word and convert that instead.
 
