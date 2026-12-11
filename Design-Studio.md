@@ -1,6 +1,8 @@
 # Design Studio: create, back up and export
 
-[Open Design Studio](https://pmdconverter-site.joanyadams3.workers.dev/pmd-design-studio/). Start from one of 50 editable starter designs, a blank page preset, or a custom size. The 22 downloadable blank PMDs are separate from the designed starters.
+[Open Design Studio](https://pmdconverter-site.joanyadams3.workers.dev/adobe-pagemaker-7-layout-maker-and-editor-online-in-browser/). Start from one of 50 editable starter designs, a blank page preset, or a custom size. The 22 downloadable blank PMDs are separate from the designed starters.
+
+Design Studio creates new layouts from scratch or from a Studio starter design. It reopens its own drafts and `.pmd-studio.json` backups, but it cannot open, import, or edit existing `.pmd` files. Export creates a new PMD with one flattened image per Studio page.
 
 1. **Set the page.** Choose a preset or enter dimensions in mm, inches, or points. To resize a draft, open **Page setup** and decide whether its artwork should scale. For a two-sided project, check each side.
 2. **Set up the canvas.** Add content and review the layout before export. Grid and guides do not print.

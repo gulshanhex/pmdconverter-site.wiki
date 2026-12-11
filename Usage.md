@@ -4,10 +4,10 @@ Start by opening the tool for your source format. Choose a small, non-confidenti
 
 | Tool | Workflow |
 | --- | --- |
-| [PDF to PMD](https://pmdconverter-site.joanyadams3.workers.dev/) | Browse/drop/paste, preview, select pages, export PMDs or ZIP. |
-| [JPG/PNG to PMD](https://pmdconverter-site.joanyadams3.workers.dev/image-to-pmd-converter/) | Preview images, choose size/placement, convert individually or batch ZIP. |
-| [Word to PMD](https://pmdconverter-site.joanyadams3.workers.dev/word-to-pmd-converter/) | DOC/DOCX renders locally through PDF; inspect fonts/page breaks, select pages, export. |
-| [Studio](https://pmdconverter-site.joanyadams3.workers.dev/pmd-design-studio/) | Pick an editable starter design or blank size, edit layers and export. |
+| [PDF to PMD](https://pmdconverter-site.joanyadams3.workers.dev/pdf-to-pagemaker-7-converter/) | Browse/drop/paste, preview, select pages, export PMDs or ZIP. |
+| [JPG/PNG to PMD](https://pmdconverter-site.joanyadams3.workers.dev/jpg-png-jpeg-image-to-pagemaker-7-pmd-converter/) | Preview images, choose size/placement, convert individually or batch ZIP. |
+| [Word to PMD](https://pmdconverter-site.joanyadams3.workers.dev/word-doc-and-docx-to-pagemaker-7-pmd-converter/) | DOC/DOCX renders locally through PDF; inspect fonts/page breaks, select pages, export. |
+| [Studio](https://pmdconverter-site.joanyadams3.workers.dev/adobe-pagemaker-7-layout-maker-and-editor-online-in-browser/) | Pick an editable starter design or blank size, edit layers and export. |
 | [22 blank templates](https://pmdconverter-site.joanyadams3.workers.dev/pagemaker-7-blank-templates/) | Download genuine empty PageMaker presets; these are separate from finished starter designs. |
 
 Wrong-tool files can be handed to their matching converter without selecting them again. For mixed batches, handle each file type in its matching tool. If browser storage is blocked, follow the displayed recovery instructions.
