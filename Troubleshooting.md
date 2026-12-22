@@ -14,3 +14,8 @@ Keep a downloadable editable project backup before attempting recovery. If you r
 - **Google isn't showing the site:** a live `robots.txt` and sitemap do not prove indexing. Check the intended domain and URL in your Search Console property rather than testing with a spoofed user-agent alone.
 
 [Engine troubleshooting](https://github.com/gulshanhex/pmdconverter/wiki/Troubleshooting) · [Issues](https://github.com/gulshanhex/pmdconverter-site/issues)
+
+- **First-time visitor sees update notice:** install/update controls respond to actual availability; browsers differ in install support. Save the draft before restarting an installed app.
+- **Text boxes in a Hindi design:** diagnose font compatibility before converting. See [Kruti Dev, DevLys and Unicode font guide](https://pmdconverter.app/tutorials/kruti-dev-devlys-unicode-mangal-pagemaker-font-fix/).
+- **Cannot edit a downloaded PMD in Studio:** the export is flattened. Return to the original editable Studio draft or import its backup.
+
